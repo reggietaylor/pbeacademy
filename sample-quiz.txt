@@ -1,0 +1,11 @@
+points|reference|question|answer
+3|Mark 1|Who prepared the way for Jesus in the wilderness?|John the Baptist.
+2|Mark 1|What occupation did Simon and Andrew have when Jesus called them?|They were fishermen.
+3|Mark 1|What did Jesus say He would make Simon and Andrew become?|Fishers of men.
+2|Mark 2|What did Jesus first say to the paralytic who was lowered through the roof?|Son, your sins are forgiven.
+3|Mark 2|Whom did Jesus call while he was sitting at the tax booth?|Levi the son of Alphaeus.
+3|Romans 3|According to Romans 3:23, who has sinned?|All have sinned and fall short of the glory of God.
+2|Romans 3|According to Romans 3, is a person justified by works of the law or by faith?|By faith apart from works of the law.
+3|1 John 1|What does God do when we confess our sins?|He is faithful and just to forgive our sins and cleanse us from all unrighteousness.
+2|1 John 1|What does the passage say God is, with no darkness in Him?|God is light.
+3|Genesis 30|What name did Rachel give the son she bore after God remembered her?|Joseph.
